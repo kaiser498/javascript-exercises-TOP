@@ -1,7 +1,7 @@
 const findTheOldest = function (arr) {
     for (let person of arr) {
-        if (!(yearOfBirth in person)) {
-            yearOfDeath: (new Date().getFullYear())
+        if (!("yearOfDeath" in person)) {
+            person.yearOfDeath = (new Date().getFullYear())
         }
     }
     arr.sort((a, b) => (
